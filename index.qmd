@@ -1,0 +1,20 @@
+---
+title: "index.qmd"
+format: html
+---
+
+## Overview
+
+This project's objective is to perform a DEB biophysical mechanistic model for 
+the endangered species Calotriton arnoldi (the Montseny brook newt) as an evaluation 
+of its viability on its endemic habitat.
+
+## Pages
+
+- [TPC](tpc.qmd): thermal performance curve for the species. 
+- [Microclimate](microclimate.qmd): microclimate model for the site.
+- [Ectotherm model](ectotherm.qmd): body temperature and activity.
+
+##Data
+
+What is in `data/` and where the raw data come from.

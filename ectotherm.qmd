@@ -1,0 +1,6 @@
+---
+title: "ectotherm.qmd"
+---
+
+This page explains the effect of temperature on the individuals and their behavioral
+and metabolic outputs

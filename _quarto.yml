@@ -1,0 +1,32 @@
+project:
+  type: website
+  output-dir: docs      # GitHub Pages will serve this folder
+
+website:
+  title: "Montseny brook newt"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Start Here
+      - href: tpc.qmd
+        text: Thermal Performance Curve
+      - href: microclimate.qmd
+        text: Microclimate
+      - href: ectotherm.qmd
+        text: Ectotherm model
+    right:
+      - icon: github
+        href: https://github.com/agnaharro/montseny-streams
+
+format:
+  html:
+    theme: cosmo
+    toc: true
+    code-fold: true       # code hidden behind a "Code" button
+    code-tools: true
+
+execute:
+  freeze: auto      # only re-run pages whose code changed
+  warning: false
+  message: false
+    

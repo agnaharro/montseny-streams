@@ -1,0 +1,48 @@
+---
+title: "tpc.qmd"
+---
+
+This page explains the statistical thermal performance curve between the metabolic
+rate (dependent variable) and temperature and mass (independent variables) of 
+the measured individuals.
+
+```{r}
+library(nls.multstart)
+library(tidyverse)
+library(plyr)
+library(rTPC)
+library(lhs)
+library(ggpmisc)
+library(ggpubr)
+library(broom)
+
+###READ DATA:
+raw_data=read.csv2("data_calotriton.csv")
+
+##C.arnoldi subset
+Calotriton_arnoldi=subset(raw_data, especie!="Calotriton_asper")
+
+###FIT MASS DEPENDENT RELATION:
+##Previous parameters
+#Constants
+k=8.62e-05
+tref=11
+
+#Starting values for the fit
+sv=c(a=1, c=0.5, e=0.5462, eh=2.1595, th=17)
+
+##Fit
+TPC_mass=nls_multstart(TME ~ 
+             a*(pes^c)*exp((-e/(8.62e-05))*((1/(temp+273.15))-(1/(11+273.15))))/(1+exp((eh/(8.62e-05))*((1/(th+273.15))-(1/(temp+273.15))))),
+             data=arnoldi,
+             iter=500,
+             start_lower=sv*0.8,
+             start_upper=sv*1.2,
+             supp_errors = 'Y',
+             lhstype = 'random')
+
+summary(TPC_mass)
+
+saveRDS(TPC_mass, "TPC_mass")
+
+

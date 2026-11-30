@@ -5,14 +5,14 @@ title: "microclimate.qmd"
 This page explains the biophysical model for calculating the stream temperature
 of any point from Montseny at any day of the year.
 
-```{r}
+```{r} LOAD PACKAGES
 library(tidyverse)
 library(readr)
 library(dplyr)
 library(terra)
 library(sf)
 
-###RUN DATA:
+```{r} RUN DATA
 ##Data tables
 terrain = read_csv("stream_terrain_montseny.csv", show_col_types = FALSE)
 
@@ -61,7 +61,7 @@ clim = clim_year |>
   filter(month == month_num)
 
 
-###THE ASSUMPTIONS:
+```{r} THE ASSUMPTIONS:
 ##Inputs that are not in the CSV files
 #Physical constants
 sigma = 5.67e-8  #Boltzmann constant (W/m2*K4)
@@ -191,7 +191,7 @@ T_air = (clim$tmin + clim$tmax) / 2 +
   (clim$tmax - clim$tmin) / 2 * cos(2 * pi * (hour - 14) / 24)
 
 
-###THE HEAT FLUXES:
+```{r} THE HEAT FLUXES
 ###evaluated at 14:00
 ###       Φ𝑛𝑒𝑡= Φ𝑠𝑤 + Φ𝑙𝑤,𝑖𝑛 + Φ𝑙𝑤,𝑜𝑢𝑡 + Φ𝑒 + Φℎ + Φ𝑏𝑒𝑑
 
@@ -232,7 +232,7 @@ heat_fluxes = function(k, T_w, T_bed10) {
 }
 
 
-###THE STREAMBED:
+##THE STREAMBED:
 ###Through the sturated gravel, heat moves in two ways: by conduction and 
 ###carried by ground-water moving between the pores.
 dz = 0.01
@@ -254,7 +254,7 @@ step_bed = function(T_bed, T_w) {
 }
 
 
-###RUN THE DAY:
+```{r} RESULTS
 ###We perfrom a daily cicle which is stopped when the final temperature matches
 ###the initial temperature (when the cicle repeats itself). We compute the six
 ###fluxes, update the bed profile, and update the water temperature with the model

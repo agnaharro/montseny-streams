@@ -17,4 +17,5 @@ of its viability on its endemic habitat.
 
 ##Data
 
-What is in `data/` and where the raw data come from.
+The main used data consists in the measure of the metabolic rate in different temperatures across 
+many individuals of Calotriton arnoldi. 

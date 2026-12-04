@@ -17,4 +17,4 @@ of its viability on its endemic habitat.
 
 ## Data
 
-The following data sets are used in this anaylisis: 
+The following data sets are used in this analysis: 

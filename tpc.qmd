@@ -1,48 +1,207 @@
 ---
-title: "tpc.qmd"
+title: "Thermal Performance Curve"
 ---
 
-This page explains the statistical thermal performance curve between the metabolic
-rate (dependent variable) and temperature and mass (independent variables) of 
-the measured individuals.
+```{r setup, warning = FALSE, message = FALSE}
+#| code-summary: "R setup"
 
-```{r}
+# packages
 library(nls.multstart)
 library(tidyverse)
-library(plyr)
 library(rTPC)
 library(lhs)
-library(ggpmisc)
-library(ggpubr)
 library(broom)
+```
+
+## Overview
+
+The relation between metabolic rate and temperature in an ectotherm is crucial to understand
+its future responses towards environmental parameters and/or changing environment. Here, we 
+fit this statistical Thermal Performance Curve (TPC) for the species Calotriton arnoldi with the package rTPC. These series are the input of the [TPC](tpc.qmd).
+
+## Data
+We run the necessary data and change it to ease the fit. 
+
+```{r data-tpc}
+#| eval: false
+#| code-summary: "Data"
 
 ###READ DATA:
 raw_data=read.csv2("data_calotriton.csv")
 
 ##C.arnoldi subset
 Calotriton_arnoldi=subset(raw_data, especie!="Calotriton_asper")
+```
+
+## Simplest TPC
+
+Below, we fit the simplest TPC for Calotriton arnoldi. This TPC just evaluates the relation
+between the metabolic rate and temperature.
+
+```{r fit-tpc}
+#| eval: false
+#| code-summary: "Fit the TPC"
+
+###FIT TPC:
+##Model
+#Start values (sv)
+sv=get_start_vals(Calotriton_arnoldi$temp,
+                  Calotriton_arnoldi$TME,
+                  model_name="gaussian_1987")
+
+#get limits
+low=get_lower_lims(Calotriton_arnoldi$temp,
+                   Calotriton_arnoldi$TME,
+                   model_name="gaussian_1987")
+
+upper=get_upper_lims(Calotriton_arnoldi$temp,
+                     Calotriton_arnoldi$TME,
+                     model_name="gaussian_1987")
+
+#fit model
+TPC=nls_multstart(TME ~ gaussian_1987(temp = temp, rmax, topt, a),
+                      data = Calotriton_arnoldi,
+                      iter = 500,
+                      start_lower = sv * 0.8,
+                      start_upper = sv * 1.2,
+                      lower = low,
+                      upper = upper,
+                      supp_errors = 'Y',
+                      lhstype = 'random')
+
+summary(TPC)
+calc_params(TPC)
+
+saveRDS(TPC, "fit/TPC.rds")
+
+
+##Predict new data
+new_data <- data.frame(temp = seq(min(Calotriton_arnoldi$temp), max(Calotriton_arnoldi$temp), 0.1))
+
+preds <- augment(TPC, newdata = new_data)
+```
+
+```{r fit-tpc}
+#| code-summary: "Load the saved model"
+
+TPC = readRDS("fit/TPC.rds")
+
+```
+
+```{r tpc-plot}
+#| code-summary: "Graphic of the TPC"
+#| fig-align: "center"
+#| fig-width: 7
+#| fig-height: 4
+#| fig-cap: "Thermal Performance Curve of Calotriton arnoldi between its metabolic rate (TME) and temperature"
+
+ggplot(Calotriton_arnoldi, mapping=aes(x=temp,y=TME))+
+  geom_point()+
+  geom_line(preds, mapping=aes(x=temp,y=.fitted), col="blue")+
+  labs(x="Temperature",
+       y="TME [μg O2/ind/min]",
+       title="Thermal Perfomance Curve of C.arnoldi")+
+  theme_bw()
+```
+
+## TPC with mass
+Then, we fit the same model introducing the effect of the mass of individuals.
+
+```{r fit-tpc_mass}
+#| eval: false
+#| code-summary: "Fit the TPC with mass"
 
 ###FIT MASS DEPENDENT RELATION:
-##Previous parameters
-#Constants
-k=8.62e-05
-tref=11
-
-#Starting values for the fit
-sv=c(a=1, c=0.5, e=0.5462, eh=2.1595, th=17)
+##Staring values
+sv=c(a=1, c=0.5, Topt=13.5, w=7)
 
 ##Fit
 TPC_mass=nls_multstart(TME ~ 
-             a*(pes^c)*exp((-e/(8.62e-05))*((1/(temp+273.15))-(1/(11+273.15))))/(1+exp((eh/(8.62e-05))*((1/(th+273.15))-(1/(temp+273.15))))),
-             data=arnoldi,
-             iter=500,
-             start_lower=sv*0.8,
-             start_upper=sv*1.2,
-             supp_errors = 'Y',
-             lhstype = 'random')
+                       (a*pes^c) * exp(-0.5*((abs(temp-Topt))/w)^2),
+                       data=Calotriton_arnoldi,
+                       iter=500,
+                       start_lower=sv*0.8,
+                       start_upper=sv*1.2,
+                       supp_errors = 'Y',
+                       lhstype = 'random')
 
 summary(TPC_mass)
 
-saveRDS(TPC_mass, "TPC_mass")
+saveRDS(TPC_mass, "fit/TPC_mass")
 
+##Predict new data
+new_data=expand.grid(temp = seq(1, 31, length.out=100),
+                 mass = seq(min(arnoldi$pes), max(arnoldi$pes), 0.5)) 
+
+pred=augment(TPC_mass, newdata=new_data)
+
+#Improve columns names
+pred= pred %>%
+      mutate(TME=.fitted) %>%
+      mutate(.fitted=NULL)
+```
+
+```{r tpc_mass-plot}
+#| code-summary: "Graphic of the TPC_mass"
+#| fig-align: "center"
+#| fig-width: 7
+#| fig-height: 4
+#| fig-cap: "Thermal Performance Curve of Calotriton arnoldi between its metabolic rate (TME), and mass and temperature"
+
+ggplot(pred, aes(x = temp, y = mass)) +
+  
+  geom_raster(aes(fill = TME)) +
+  
+  geom_contour(
+    aes(z = TME),
+    color = "grey1",
+    bins = 8
+  ) +
+  
+  
+  scale_fill_viridis_c(
+    name = "Predicted TME\n[μg O2/ind/min]"
+  ) +
+  
+  labs(
+    x = "Temperature (ºC)",
+    y = "Mass (g)",
+    title = "Interaction temperature × mass in the matabolic rate of Calotriton arnoldi"
+  ) +
+  
+  theme_bw()
+```
+
+## The effect of subspecies
+Calotriton arnoldi has two subspecies: Calotriton arnoldi arnoldi (which lives in the occidental
+part of Montseny), and Calotriton anroldi laietanus (oriental). Both live in different thermal 
+conditions, as the oriental part is warmer than the occidental. Therefore, there may be some 
+adaptive physiological differences between the two populations. We introduce the subspecies effect
+on the TPC_mass as a dummy variable.
+
+```{r fit-tpc_mass_ssp}
+#| eval: false
+#| code-summary: "Fit the TPC_mass with the subspecies effect"
+
+###DUMMY VARIABLE FOR SUBSPECIES (arnoldi = 0 // laietanus = 1):
+Calotriton_arnoldi$D = ifelse(C_arnoldi$especie == "Calotriton_arnoldi_laietanus", 1,
+                              0)
+
+###FIT:
+##Model with dummy variable in all parameters
+sv=c(a0=2.6058 , a1=5.5811 - 2.6058, c0=0.6207, c1=0.1698 - 0.6207, w0=7.9027, w1=9.1529 - 7.9027, Topt0=12.4400, Topt1=13.9395 - 12.4400)
+
+TPC_mass_spp = nls_multstart(TME ~ 
+                      ((a0+ a1*D)*pes^(c0 + c1*D)) * exp(-0.5*((abs(temp-(Topt0 + Topt1*D)))/(w0 + w1*D))^2),
+                      data=C_arnoldi,
+                      iter=500,
+                      start_lower=sv*0.8,
+                      start_upper=sv*1.2,
+                      supp_errors = 'Y',
+                      lhstype = 'random')
+
+summary(TPC_mass_spp)
+
+saveRDS(TPC_mass_spp, "fit/TPC_mass_spp")
+```
 

@@ -7,7 +7,7 @@ format: html
 
 This project's main objective is to perform a DEB biophysical mechanistic model for 
 the endangered species Calotriton arnoldi (the Montseny brook newt) as an evaluation 
-of its viability on its endemic habitat.
+of its physiological performance under certain environmental conditions.
 
 ## Pages
 

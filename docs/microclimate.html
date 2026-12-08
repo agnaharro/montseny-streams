@@ -219,8 +219,8 @@ window.Quarto = {
 
 
 <p>This page explains the biophysical model for calculating the stream temperature of any point from Montseny at any day of the year.</p>
-<p>```amx LOAD PACKAGES library(tidyverse) library(readr) library(dplyr) library(terra) library(sf)</p>
-<p>```amx RUN DATA ##Data tables terrain = read_csv(“stream_terrain_montseny.csv”, show_col_types = FALSE)</p>
+<p>```vet LOAD PACKAGES library(tidyverse) library(readr) library(dplyr) library(terra) library(sf)</p>
+<p>```vet RUN DATA ##Data tables terrain = read_csv(“stream_terrain_montseny.csv”, show_col_types = FALSE)</p>
 <p>climate = read_csv(“stream_climate_montseny.csv”, show_col_types = FALSE)</p>
 <p>###CHOOSE THE POINT AND THE DAY: ##We pick a point the upstream surface of which is at least 1 Km2. That’s because ##smaller streams usually dry up. punt = data.frame(lat = 41.764558, lon = 2.448911) #Reference point</p>
 <p>points = terrain |&gt; filter(upstream_area_m2 &gt; 1e6, !is.na(canopy_height_mean))</p>
@@ -233,7 +233,7 @@ window.Quarto = {
 <p>##We pick a day doy = 349 #a day of the year date = as.Date(doy - 1, origin = “2001-01-01”) month_num = as.integer(format(date, “%m”)) day_label = paste(as.integer(format(date, “%d”)), format(date, “%B”))</p>
 <p>##Climate for that point and day clim_year = climate |&gt; filter(longitude == point<span class="math inline">\(lon, latitude == point\)</span>lat)</p>
 <p>clim = clim_year |&gt; filter(month == month_num)</p>
-<p>```amx THE ASSUMPTIONS: ##Inputs that are not in the CSV files #Physical constants sigma = 5.67e-8 #Boltzmann constant (W/m2<em>K4) rho_cw = 4.186e6 #Volumetric heat capacity of the water (J/m3</em>K) deg = pi/180 #Degrees to radians</p>
+<p>```vet THE ASSUMPTIONS: ##Inputs that are not in the CSV files #Physical constants sigma = 5.67e-8 #Boltzmann constant (W/m2<em>K4) rho_cw = 4.186e6 #Volumetric heat capacity of the water (J/m3</em>K) deg = pi/180 #Degrees to radians</p>
 <p>#Assumed values (can be changed to see their effect) shade = 0.7 #Proportion of radiation blocked by canopy albedo = 0.03 #Proportion of sunlight reflected by the water wind_factor = 0.3 #Wind at the water surface / opened-ground wind q_specific = 0.060 / 7.9e6 #discharge per m2 of catchment (caudal conca), [m3/s*m2] gw_gain = 0.10 / 1500 #Proportion of the energetic flow gained from the ground water per m k_bed = 1.6 #Thermal conductivity of the bed (cauce) [W/m*K] rho_c_bed = 2.8e6 #Heat capacity of saturated gravel(the bed) [J/m3*K] q_darcy = -0.5 / 86400 #Vertical water flux through the bed (m/s) #(negative means an upwelling from the ground water)</p>
 <p>#Derived hidraulic (discharged, width…) values #There’s a correlation between the discharge and the hidrualic geometrics #(W ~ Q^0.5, d ~ Q^0.4) discharge = q_specific * point$upstream_area_m2 width = 10.2 * discharge^0.5 depth = 0.43 * discharge^0.4 qL_over_A = gw_gain * discharge / (width * depth) #s-1</p>
 <p>#Groundwater temperature sits near the mean annual air temperature T_gw &lt;- mean(clim_year$tavg)</p>
@@ -257,7 +257,7 @@ window.Quarto = {
 <p>#Scale each shape so the total’s day matches Worldclim, W/m2 direct = H * (1 - diffuse_frac) * direct_shape / sum(direct_shape * dt) diffuse = H * diffuse_frac * diffuse_shape / sum(diffuse_shape * dt)</p>
 <p>#Cloud cover cloud = min(max(1- Kt / 0.75, 0), 1)</p>
 <p>##Air temperature, humidity and wind. Air temp is highest at 14:00 ##Vapour pressure changes little through the day. We keep it constant ##Relative humidity raises at night as the air cools ##Wind is constant (set at the Assumptions step) T_air = (clim<span class="math inline">\(tmin + clim\)</span>tmax) / 2 + (clim<span class="math inline">\(tmax - clim\)</span>tmin) / 2 * cos(2 * pi * (hour - 14) / 24)</p>
-<p>```amx THE HEAT FLUXES ###evaluated at 14:00 ### Φ𝑛𝑒𝑡= Φ𝑠𝑤 + Φ𝑙𝑤,𝑖𝑛 + Φ𝑙𝑤,𝑜𝑢𝑡 + Φ𝑒 + Φℎ + Φ𝑏𝑒𝑑</p>
+<p>```vet THE HEAT FLUXES ###evaluated at 14:00 ### Φ𝑛𝑒𝑡= Φ𝑠𝑤 + Φ𝑙𝑤,𝑖𝑛 + Φ𝑙𝑤,𝑜𝑢𝑡 + Φ𝑒 + Φℎ + Φ𝑏𝑒𝑑</p>
 <p>##sw: shortwave solar radiation. Depends on water’s albedo, canopy shade and ## the sky_view_factor sw = (1 - albedo) * (1 - shade) * (direct * sunlit + diffuse * point$sky_view_factor)</p>
 <p>##lw, in: incoming longwave radiation. Radiation issued directly by the sky. ## Depends on its emissivity (Ea), wich depends on the vapour pressure, and the cloud cover</p>
 <p>##lw, out: outgoing longwave radiation. Radiation issued by the water. ## Water is near a black body which emits at its own temperature ## (Boltzmann’s formula)</p>
@@ -269,7 +269,7 @@ f_wind = (9.2 + 0.46 * wind^2) / 1.333</p>
 <p>heat_fluxes = function(k, T_w, T_bed10) { Ta_K = T_air[k] + 273.15 eps_air = 1.24 * (e_air / Ta_K)^(1 / 7) * (1 + 0.17 * cloud^2) c( shortwave = sw[k], longwave_in = 0.96 * sigma * Ta_K^4 * (sky_open * eps_air + (1 - sky_open) * 0.96), longwave_out = -0.97 * sigma * (T_w + 273.15)^4, evaporation = -f_wind * (sat_vp(T_w) - e_air), sensible = -f_wind * 6.1e-4 * pressure * (T_w - T_air[k]), bed = k_bed * (T_bed10 - T_w) / 0.10 ) }</p>
 <p>##THE STREAMBED: ###Through the sturated gravel, heat moves in two ways: by conduction and ###carried by ground-water moving between the pores. dz = 0.01 z = seq(0, 1.5, by = dz) alpha = k_bed / rho_c_bed v = rho_cw / rho_c_bed * q_darcy i10 = which.min(abs(z - 0.10)) #grid node at 10 cm+ inner = 2:(length(z) - 1)</p>
 <p>step_bed = function(T_bed, T_w) { T_bed[1] = T_w T_bed[length(z)] = T_gw diffusion = (T_bed[inner + 1] - 2 * T_bed[inner] + T_bed[inner - 1]) / dz^2 # upwind difference for the advection term gradient = if (v &lt; 0) (T_bed[inner + 1] - T_bed[inner]) / dz else (T_bed[inner] - T_bed[inner - 1]) / dz T_bed[inner] = T_bed[inner] + dt * (alpha * diffusion - v * gradient) T_bed }</p>
-<p>```amx RESULTS ###We perfrom a daily cicle which is stopped when the final temperature matches ###the initial temperature (when the cicle repeats itself). We compute the six ###fluxes, update the bed profile, and update the water temperature with the model ###equation minute by minute. T_w = T_gw T_bed = rep(T_gw, length(z))</p>
+<p>```vet RESULTS ###We perfrom a daily cicle which is stopped when the final temperature matches ###the initial temperature (when the cicle repeats itself). We compute the six ###fluxes, update the bed profile, and update the water temperature with the model ###equation minute by minute. T_w = T_gw T_bed = rep(T_gw, length(z))</p>
 <p>for(day_run in 1:10) { T_start = T_w results = vector(“list”, length(time_s)) for (k in seq_along(time_s)) { flux = heat_fluxes(k, T_w, T_bed[i10]) net = sum(flux) results[[k]] = c(hour = hour[k], T_water = T_w, T_air = T_air[k], flux, net = net) T_bed = step_bed(T_bed, T_w) T_w = T_w + dt * (net / (rho_cw * depth) + qL_over_A * (T_gw - T_w)) } if (abs(T_w - T_start) &lt; 0.001) break }</p>
 <p>##Results of the temperatures and fluxes minute by minute sot_day_results_12 = as_tibble(do.call(rbind, results))</p>
 

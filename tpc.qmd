@@ -23,7 +23,6 @@ fit this statistical Thermal Performance Curve (TPC) for the species Calotriton 
 We run the necessary data and change it to ease the fit. 
 
 ```{r data-tpc}
-#| eval: false
 #| code-summary: "Data"
 
 ###READ DATA:
@@ -39,7 +38,6 @@ Below, we fit the simplest TPC for Calotriton arnoldi. This TPC just evaluates t
 between the metabolic rate and temperature.
 
 ```{r fit-tpc}
-#| eval: false
 #| code-summary: "Fit the TPC"
 
 ###FIT TPC:
@@ -81,7 +79,7 @@ new_data <- data.frame(temp = seq(min(Calotriton_arnoldi$temp), max(Calotriton_a
 preds <- augment(TPC, newdata = new_data)
 ```
 
-```{r fit-tpc}
+```{r load-tpc}
 #| code-summary: "Load the saved model"
 
 TPC = readRDS("fit/TPC")
@@ -108,7 +106,6 @@ ggplot(Calotriton_arnoldi, mapping=aes(x=temp,y=TME))+
 Then, we fit the same model introducing the effect of the mass of individuals.
 
 ```{r fit-tpc_mass}
-#| eval: false
 #| code-summary: "Fit the TPC with mass"
 
 ###FIT MASS DEPENDENT RELATION:
@@ -141,7 +138,7 @@ pred= pred %>%
       mutate(.fitted=NULL)
 ```
 
-```{r fit-tpc_mass}
+```{r load-tpc_mass}
 #| code-summary: "Load the saved model"
 
 TPC = readRDS("fit/TPC_mass")
@@ -187,7 +184,6 @@ adaptive physiological differences between the two populations. We introduce the
 on the TPC_mass as a dummy variable.
 
 ```{r fit-tpc_mass_ssp}
-#| eval: false
 #| code-summary: "Fit the TPC_mass with the subspecies effect"
 
 ###DUMMY VARIABLE FOR SUBSPECIES (arnoldi = 0 // laietanus = 1):
@@ -212,7 +208,7 @@ summary(TPC_mass_spp)
 saveRDS(TPC_mass_spp, "fit/TPC_mass_spp")
 ```
 
-```{r fit-tpc_mass_spp}
+```{r load-tpc_mass_spp}
 #| code-summary: "Load the saved model"
 
 TPC = readRDS("fit/TPC_mass_spp")

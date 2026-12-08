@@ -26,7 +26,7 @@ We run the necessary data and change it to ease the fit.
 #| code-summary: "Data"
 
 ###READ DATA:
-raw_data=read.csv2("data_calotriton.csv")
+raw_data=read.csv2("data/data_calotriton.csv")
 
 ##C.arnoldi subset
 Calotriton_arnoldi=subset(raw_data, especie!="Calotriton_asper")

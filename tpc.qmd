@@ -128,7 +128,7 @@ saveRDS(TPC_mass, "fit/TPC_mass")
 
 ##Predict new data
 new_data=expand.grid(temp = seq(1, 31, length.out=100),
-                 mass = seq(min(arnoldi$pes), max(arnoldi$pes), 0.5)) 
+                 mass = seq(min(Calotriton_arnoldi$pes), max(Calotriton_arnoldi$pes), 0.5)) 
 
 pred=augment(TPC_mass, newdata=new_data)
 
@@ -187,7 +187,7 @@ on the TPC_mass as a dummy variable.
 #| code-summary: "Fit the TPC_mass with the subspecies effect"
 
 ###DUMMY VARIABLE FOR SUBSPECIES (arnoldi = 0 // laietanus = 1):
-Calotriton_arnoldi$D = ifelse(C_arnoldi$especie == "Calotriton_arnoldi_laietanus", 1,
+Calotriton_arnoldi$D = ifelse(Calotriton_arnoldi$especie == "Calotriton_arnoldi_laietanus", 1,
                               0)
 
 ###FIT:
@@ -196,7 +196,7 @@ sv=c(a0=2.6058 , a1=5.5811 - 2.6058, c0=0.6207, c1=0.1698 - 0.6207, w0=7.9027, w
 
 TPC_mass_spp = nls_multstart(TME ~ 
                       ((a0+ a1*D)*pes^(c0 + c1*D)) * exp(-0.5*((abs(temp-(Topt0 + Topt1*D)))/(w0 + w1*D))^2),
-                      data=C_arnoldi,
+                      data=Calotriton_arnoldi,
                       iter=500,
                       start_lower=sv*0.8,
                       start_upper=sv*1.2,

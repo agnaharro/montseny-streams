@@ -72,7 +72,7 @@ TPC=nls_multstart(TME ~ gaussian_1987(temp = temp, rmax, topt, a),
 summary(TPC)
 calc_params(TPC)
 
-saveRDS(TPC, "fit/TPC.rds")
+saveRDS(TPC, "fit/TPC")
 
 
 ##Predict new data
@@ -141,6 +141,13 @@ pred= pred %>%
       mutate(.fitted=NULL)
 ```
 
+```{r fit-tpc_mass}
+#| code-summary: "Load the saved model"
+
+TPC = readRDS("fit/TPC_mass")
+
+```
+
 ```{r tpc_mass-plot}
 #| code-summary: "Graphic of the TPC_mass"
 #| fig-align: "center"
@@ -205,3 +212,9 @@ summary(TPC_mass_spp)
 saveRDS(TPC_mass_spp, "fit/TPC_mass_spp")
 ```
 
+```{r fit-tpc_mass_spp}
+#| code-summary: "Load the saved model"
+
+TPC = readRDS("fit/TPC_mass_spp")
+
+```

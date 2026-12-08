@@ -66,11 +66,9 @@ TPC=nls_multstart(TME ~ gaussian_1987(temp = temp, rmax, topt, a),
                       upper = upper,
                       supp_errors = 'Y',
                       lhstype = 'random')
+saveRDS(TPC, "fit/TPC")
 
 summary(TPC)
-calc_params(TPC)
-
-saveRDS(TPC, "fit/TPC")
 
 
 ##Predict new data

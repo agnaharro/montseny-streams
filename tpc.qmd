@@ -84,7 +84,7 @@ preds <- augment(TPC, newdata = new_data)
 ```{r fit-tpc}
 #| code-summary: "Load the saved model"
 
-TPC = readRDS("fit/TPC.rds")
+TPC = readRDS("fit/TPC")
 
 ```
 

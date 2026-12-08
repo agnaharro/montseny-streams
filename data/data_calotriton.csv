@@ -1,0 +1,479 @@
+temp;ind;especie;loc;sexe;pes;TME 
+7;POR11F;Calotriton_arnoldi_arnoldi;Or.;F;4,9;5,6
+7;POR179F;Calotriton_arnoldi_arnoldi;Or.;F;5,44;5
+7;POR183F;Calotriton_arnoldi_arnoldi;Or.;F;3,82;4,4
+7;POR340F;Calotriton_arnoldi_arnoldi;Or.;F;4,47;3,4
+7;POR51F;Calotriton_arnoldi_arnoldi;Or.;F;6,16;4,9
+7;POR52F;Calotriton_arnoldi_arnoldi;Or.;F;4,96;4
+7;POR53F;Calotriton_arnoldi_arnoldi;Or.;F;6,69;10,1
+7;POR56F;Calotriton_arnoldi_arnoldi;Or.;F;5,08;4,9
+7;TOR16F;Calotriton_arnoldi_arnoldi;Or.;F;5,69;3,6
+7;TOR19F;Calotriton_arnoldi_arnoldi;Or.;F;4,97;5,6
+7;OR140M;Calotriton_arnoldi_arnoldi;Or.;M;6,3;5,4
+7;OR311M;Calotriton_arnoldi_arnoldi;Or.;M;5,8;7,1
+7;OR315M;Calotriton_arnoldi_arnoldi;Or.;M;4,3;4,8
+7;OR40M;Calotriton_arnoldi_arnoldi;Or.;M;6,36;8,7
+7;OR63M;Calotriton_arnoldi_arnoldi;Or.;M;5,44;5,9
+7;TOR10M;Calotriton_arnoldi_arnoldi;Or.;M;6,22;7,8
+7;TOR14M;Calotriton_arnoldi_arnoldi;Or.;M;5,59;7,1
+7;TOR17M;Calotriton_arnoldi_arnoldi;Or.;M;5,94;4,6
+7;TOR18M;Calotriton_arnoldi_arnoldi;Or.;M;5,81;7,6
+7;TOR29M;Calotriton_arnoldi_arnoldi;Or.;M;6,58;8
+9;POR11F;Calotriton_arnoldi_arnoldi;Or.;F;4,69;7,1
+9;POR179F;Calotriton_arnoldi_arnoldi;Or.;F;5,32;5,6
+9;POR183F;Calotriton_arnoldi_arnoldi;Or.;F;3,74;6,8
+9;POR340F;Calotriton_arnoldi_arnoldi;Or.;F;4,31;3,4
+9;POR51F;Calotriton_arnoldi_arnoldi;Or.;F;6,14;7,4
+9;POR52F;Calotriton_arnoldi_arnoldi;Or.;F;5,24;7,6
+9;POR53F;Calotriton_arnoldi_arnoldi;Or.;F;5,63;9,3
+9;POR56F;Calotriton_arnoldi_arnoldi;Or.;F;5,2;6,4
+9;TOR16F;Calotriton_arnoldi_arnoldi;Or.;F;5,72;7,2
+9;TOR19F;Calotriton_arnoldi_arnoldi;Or.;F;4,99;5,6
+9;OR140M;Calotriton_arnoldi_arnoldi;Or.;M;6,19;4,1
+9;OR311M;Calotriton_arnoldi_arnoldi;Or.;M;5,29;7,8
+9;OR315M;Calotriton_arnoldi_arnoldi;Or.;M;4,4;6,5
+9;OR40M;Calotriton_arnoldi_arnoldi;Or.;M;6,64;8,2
+9;OR63M;Calotriton_arnoldi_arnoldi;Or.;M;5,3;4,1
+9;TOR10M;Calotriton_arnoldi_arnoldi;Or.;M;6,23;8,4
+9;TOR14M;Calotriton_arnoldi_arnoldi;Or.;M;5,52;7,6
+9;TOR17M;Calotriton_arnoldi_arnoldi;Or.;M;5,69;4,6
+9;TOR18M;Calotriton_arnoldi_arnoldi;Or.;M;5,88;8,5
+9;TOR29M;Calotriton_arnoldi_arnoldi;Or.;M;6,51;6,6
+11;POR11F;Calotriton_arnoldi_arnoldi;Or.;F;5;8,9
+11;POR179F;Calotriton_arnoldi_arnoldi;Or.;F;5,25;6,2
+11;POR183F;Calotriton_arnoldi_arnoldi;Or.;F;3,74;7,1
+11;POR340F;Calotriton_arnoldi_arnoldi;Or.;F;4,5;6,3
+11;POR51F;Calotriton_arnoldi_arnoldi;Or.;F;6,24;5,2
+11;POR52F;Calotriton_arnoldi_arnoldi;Or.;F;5,43;6,3
+11;POR53F;Calotriton_arnoldi_arnoldi;Or.;F;5,84;7,8
+11;POR56F;Calotriton_arnoldi_arnoldi;Or.;F;5,35;8,4
+11;TOR16F;Calotriton_arnoldi_arnoldi;Or.;F;6,3;8,7
+11;TOR19F;Calotriton_arnoldi_arnoldi;Or.;F;5,16;6,5
+11;OR140M;Calotriton_arnoldi_arnoldi;Or.;M;6,62;6
+11;OR311M;Calotriton_arnoldi_arnoldi;Or.;M;5,25;7,9
+11;OR315M;Calotriton_arnoldi_arnoldi;Or.;M;4,61;7,2
+11;OR40M;Calotriton_arnoldi_arnoldi;Or.;M;6,04;8
+11;OR63M;Calotriton_arnoldi_arnoldi;Or.;M;5,47;5,7
+11;TOR10M;Calotriton_arnoldi_arnoldi;Or.;M;6,54;9,5
+11;TOR14M;Calotriton_arnoldi_arnoldi;Or.;M;5,45;7,8
+11;TOR17M;Calotriton_arnoldi_arnoldi;Or.;M;5,82;6,9
+11;TOR18M;Calotriton_arnoldi_arnoldi;Or.;M;5,84;8,8
+11;TOR29M;Calotriton_arnoldi_arnoldi;Or.;M;6,64;9,7
+13;POR11F;Calotriton_arnoldi_arnoldi;Or.;F;4,54;7,8
+13;POR179F;Calotriton_arnoldi_arnoldi;Or.;F;5,28;5,4
+13;POR183F;Calotriton_arnoldi_arnoldi;Or.;F;3,77;7,2
+13;POR340F;Calotriton_arnoldi_arnoldi;Or.;F;4,08;5,4
+13;POR51F;Calotriton_arnoldi_arnoldi;Or.;F;6,25;7,6
+13;POR52F;Calotriton_arnoldi_arnoldi;Or.;F;5,45;6,3
+13;POR53F;Calotriton_arnoldi_arnoldi;Or.;F;5,45;9
+13;POR56F;Calotriton_arnoldi_arnoldi;Or.;F;5,37;9,5
+13;TOR16F;Calotriton_arnoldi_arnoldi;Or.;F;5,86;9,2
+13;TOR19F;Calotriton_arnoldi_arnoldi;Or.;F;4,81;4,5
+13;OR140M;Calotriton_arnoldi_arnoldi;Or.;M;6,33;5,9
+13;OR311M;Calotriton_arnoldi_arnoldi;Or.;M;5,05;6,6
+13;OR315M;Calotriton_arnoldi_arnoldi;Or.;M;4,44;7
+13;OR40M;Calotriton_arnoldi_arnoldi;Or.;M;6,82;9,7
+13;OR63M;Calotriton_arnoldi_arnoldi;Or.;M;5,74;5,5
+13;TOR10M;Calotriton_arnoldi_arnoldi;Or.;M;6,6;10,3
+13;TOR14M;Calotriton_arnoldi_arnoldi;Or.;M;5,2;7,7
+13;TOR17M;Calotriton_arnoldi_arnoldi;Or.;M;5,76;6,9
+13;TOR18M;Calotriton_arnoldi_arnoldi;Or.;M;5,21;10,4
+13;TOR29M;Calotriton_arnoldi_arnoldi;Or.;M;6,33;7
+15;POR11F;Calotriton_arnoldi_arnoldi;Or.;F;4,37;7,3
+15;POR179F;Calotriton_arnoldi_arnoldi;Or.;F;5,29;4,5
+15;POR183F;Calotriton_arnoldi_arnoldi;Or.;F;3,59;7,1
+15;POR340F;Calotriton_arnoldi_arnoldi;Or.;F;3,96;5,1
+15;POR51F;Calotriton_arnoldi_arnoldi;Or.;F;5,76;5,3
+15;POR52F;Calotriton_arnoldi_arnoldi;Or.;F;4,91;6,9
+15;POR53F;Calotriton_arnoldi_arnoldi;Or.;F;5,2;8,7
+15;POR56F;Calotriton_arnoldi_arnoldi;Or.;F;5,14;10
+15;TOR16F;Calotriton_arnoldi_arnoldi;Or.;F;5,58;8,7
+15;TOR19F;Calotriton_arnoldi_arnoldi;Or.;F;4,29;6,9
+15;OR140M;Calotriton_arnoldi_arnoldi;Or.;M;5,88;5,6
+15;OR311M;Calotriton_arnoldi_arnoldi;Or.;M;4,6;7,5
+15;OR315M;Calotriton_arnoldi_arnoldi;Or.;M;3,94;6,2
+15;OR40M;Calotriton_arnoldi_arnoldi;Or.;M;6,68;6
+15;OR63M;Calotriton_arnoldi_arnoldi;Or.;M;5,23;5,3
+15;TOR10M;Calotriton_arnoldi_arnoldi;Or.;M;6,3;7,9
+15;TOR14M;Calotriton_arnoldi_arnoldi;Or.;M;5,29;7,8
+15;TOR17M;Calotriton_arnoldi_arnoldi;Or.;M;5,64;9,4
+15;TOR18M;Calotriton_arnoldi_arnoldi;Or.;M;5,27;7,8
+15;TOR29M;Calotriton_arnoldi_arnoldi;Or.;M;6,18;5,8
+17;POR11F;Calotriton_arnoldi_arnoldi;Or.;F;4,16;6,7
+17;POR179F;Calotriton_arnoldi_arnoldi;Or.;F;5,42;6,1
+17;POR183F;Calotriton_arnoldi_arnoldi;Or.;F;3,63;4,5
+17;POR340F;Calotriton_arnoldi_arnoldi;Or.;F;3,9;3,7
+17;POR51F;Calotriton_arnoldi_arnoldi;Or.;F;5,72;6
+17;POR52F;Calotriton_arnoldi_arnoldi;Or.;F;4,96;3,5
+17;POR53F;Calotriton_arnoldi_arnoldi;Or.;F;5,2;7,2
+17;POR56F;Calotriton_arnoldi_arnoldi;Or.;F;5,12;5,6
+17;TOR16F;Calotriton_arnoldi_arnoldi;Or.;F;5,31;8,5
+17;TOR19F;Calotriton_arnoldi_arnoldi;Or.;F;3,76;1,7
+17;OR140M;Calotriton_arnoldi_arnoldi;Or.;M;5,9;7,4
+17;OR311M;Calotriton_arnoldi_arnoldi;Or.;M;4,54;7
+17;OR315M;Calotriton_arnoldi_arnoldi;Or.;M;3,9;6,3
+17;OR40M;Calotriton_arnoldi_arnoldi;Or.;M;6,47;7,6
+17;OR63M;Calotriton_arnoldi_arnoldi;Or.;M;5,69;7,3
+17;TOR10M;Calotriton_arnoldi_arnoldi;Or.;M;6,9;9,6
+17;TOR14M;Calotriton_arnoldi_arnoldi;Or.;M;5,57;6,7
+17;TOR17M;Calotriton_arnoldi_arnoldi;Or.;M;5,76;7,3
+17;TOR18M;Calotriton_arnoldi_arnoldi;Or.;M;6,01;5,8
+17;TOR29M;Calotriton_arnoldi_arnoldi;Or.;M;6;8,3
+7;POC06F;Calotriton_arnoldi_laietanus;Occ.;F;4,93;5,7
+7;POC07F;Calotriton_arnoldi_laietanus;Occ.;F;4,93;6,2
+7;POC09F;Calotriton_arnoldi_laietanus;Occ.;F;5,53;7,4
+7;POC10F;Calotriton_arnoldi_laietanus;Occ.;F;4,19;4,8
+7;POC17F;Calotriton_arnoldi_laietanus;Occ.;F;4,74;7,1
+7;POC18F;Calotriton_arnoldi_laietanus;Occ.;F;4,76;6,7
+7;POC19F;Calotriton_arnoldi_laietanus;Occ.;F;5,01;5,6
+7;POC21F;Calotriton_arnoldi_laietanus;Occ.;F;5,1;5
+7;POC22F;Calotriton_arnoldi_laietanus;Occ.;F;5,22;6,5
+7;POC34F;Calotriton_arnoldi_laietanus;Occ.;F;5,33;7,2
+7;POC06M;Calotriton_arnoldi_laietanus;Occ.;M;5,38;6,9
+7;POC07M;Calotriton_arnoldi_laietanus;Occ.;M;6,09;6,6
+7;POC09M;Calotriton_arnoldi_laietanus;Occ.;M;5,77;7,8
+7;POC10M;Calotriton_arnoldi_laietanus;Occ.;M;5,99;7,5
+7;POC17M;Calotriton_arnoldi_laietanus;Occ.;M;6,38;5,9
+7;POC18M;Calotriton_arnoldi_laietanus;Occ.;M;4,99;5,6
+7;POC19M;Calotriton_arnoldi_laietanus;Occ.;M;5,3;5,1
+7;POC21M;Calotriton_arnoldi_laietanus;Occ.;M;6,02;4,8
+7;POC22M;Calotriton_arnoldi_laietanus;Occ.;M;5,86;4,6
+7;POC34M;Calotriton_arnoldi_laietanus;Occ.;M;5,27;3,8
+9;POC06F;Calotriton_arnoldi_laietanus;Occ.;F;5,14;4,6
+9;POC07F;Calotriton_arnoldi_laietanus;Occ.;F;5,17;6,7
+9;POC09F;Calotriton_arnoldi_laietanus;Occ.;F;5,59;6,4
+9;POC10F;Calotriton_arnoldi_laietanus;Occ.;F;4,22;5,8
+9;POC17F;Calotriton_arnoldi_laietanus;Occ.;F;4,65;6,3
+9;POC18F;Calotriton_arnoldi_laietanus;Occ.;F;5,04;5
+9;POC19F;Calotriton_arnoldi_laietanus;Occ.;F;5,23;5,4
+9;POC21F;Calotriton_arnoldi_laietanus;Occ.;F;5,34;4,6
+9;POC22F;Calotriton_arnoldi_laietanus;Occ.;F;5,71;6,4
+9;POC34F;Calotriton_arnoldi_laietanus;Occ.;F;5,56;6,6
+9;POC06M;Calotriton_arnoldi_laietanus;Occ.;M;5,34;5,1
+9;POC07M;Calotriton_arnoldi_laietanus;Occ.;M;5,94;4,4
+9;POC09M;Calotriton_arnoldi_laietanus;Occ.;M;5,96;7,5
+9;POC10M;Calotriton_arnoldi_laietanus;Occ.;M;5,64;6,1
+9;POC17M;Calotriton_arnoldi_laietanus;Occ.;M;6,85;4,8
+9;POC18M;Calotriton_arnoldi_laietanus;Occ.;M;4,89;4
+9;POC19M;Calotriton_arnoldi_laietanus;Occ.;M;5,23;4,3
+9;POC21M;Calotriton_arnoldi_laietanus;Occ.;M;5,59;5,3
+9;POC22M;Calotriton_arnoldi_laietanus;Occ.;M;6,26;4,8
+9;POC34M;Calotriton_arnoldi_laietanus;Occ.;M;5,25;6,9
+11;POC06F;Calotriton_arnoldi_laietanus;Occ.;F;4,73;5,9
+11;POC07F;Calotriton_arnoldi_laietanus;Occ.;F;5,06;7,5
+11;POC09F;Calotriton_arnoldi_laietanus;Occ.;F;5,61;8
+11;POC10F;Calotriton_arnoldi_laietanus;Occ.;F;4,4;8,4
+11;POC17F;Calotriton_arnoldi_laietanus;Occ.;F;4,67;7,4
+11;POC18F;Calotriton_arnoldi_laietanus;Occ.;F;5,14;7,3
+11;POC19F;Calotriton_arnoldi_laietanus;Occ.;F;4,69;9,1
+11;POC21F;Calotriton_arnoldi_laietanus;Occ.;F;5,05;4,2
+11;POC22F;Calotriton_arnoldi_laietanus;Occ.;F;5,56;7
+11;POC34F;Calotriton_arnoldi_laietanus;Occ.;F;5,43;7,3
+11;POC06M;Calotriton_arnoldi_laietanus;Occ.;M;5,47;7,3
+11;POC07M;Calotriton_arnoldi_laietanus;Occ.;M;6,28;7,6
+11;POC09M;Calotriton_arnoldi_laietanus;Occ.;M;5,82;6,7
+11;POC10M;Calotriton_arnoldi_laietanus;Occ.;M;5,94;7,7
+11;POC17M;Calotriton_arnoldi_laietanus;Occ.;M;6,39;6,5
+11;POC18M;Calotriton_arnoldi_laietanus;Occ.;M;4,88;7,7
+11;POC19M;Calotriton_arnoldi_laietanus;Occ.;M;5,29;6,2
+11;POC21M;Calotriton_arnoldi_laietanus;Occ.;M;6,12;8,7
+11;POC22M;Calotriton_arnoldi_laietanus;Occ.;M;5,95;5,6
+11;POC34M;Calotriton_arnoldi_laietanus;Occ.;M;5,21;5,5
+13;POC06F;Calotriton_arnoldi_laietanus;Occ.;F;4,55;8
+13;POC07F;Calotriton_arnoldi_laietanus;Occ.;F;4,95;8,3
+13;POC09F;Calotriton_arnoldi_laietanus;Occ.;F;5,95;9,5
+13;POC10F;Calotriton_arnoldi_laietanus;Occ.;F;4,4;9,2
+13;POC17F;Calotriton_arnoldi_laietanus;Occ.;F;4,68;7,8
+13;POC18F;Calotriton_arnoldi_laietanus;Occ.;F;4,82;7,2
+13;POC19F;Calotriton_arnoldi_laietanus;Occ.;F;5,02;8,6
+13;POC21F;Calotriton_arnoldi_laietanus;Occ.;F;5,28;6,8
+13;POC22F;Calotriton_arnoldi_laietanus;Occ.;F;5,11;8,7
+13;POC34F;Calotriton_arnoldi_laietanus;Occ.;F;5,23;8
+13;POC06M;Calotriton_arnoldi_laietanus;Occ.;M;5,09;5,7
+13;POC07M;Calotriton_arnoldi_laietanus;Occ.;M;6,12;8,8
+13;POC09M;Calotriton_arnoldi_laietanus;Occ.;M;5,85;6,4
+13;POC10M;Calotriton_arnoldi_laietanus;Occ.;M;5,7;9,9
+13;POC17M;Calotriton_arnoldi_laietanus;Occ.;M;6,08;7,4
+13;POC18M;Calotriton_arnoldi_laietanus;Occ.;M;5,05;8,5
+13;POC19M;Calotriton_arnoldi_laietanus;Occ.;M;5,47;6,2
+13;POC21M;Calotriton_arnoldi_laietanus;Occ.;M;5,82;9,2
+13;POC22M;Calotriton_arnoldi_laietanus;Occ.;M;5,66;7,8
+13;POC34M;Calotriton_arnoldi_laietanus;Occ.;M;5,39;8,2
+15;POC06F;Calotriton_arnoldi_laietanus;Occ.;F;4,75;7,1
+15;POC07F;Calotriton_arnoldi_laietanus;Occ.;F;5,37;7,8
+15;POC09F;Calotriton_arnoldi_laietanus;Occ.;F;5,34;7,6
+15;POC10F;Calotriton_arnoldi_laietanus;Occ.;F;4,51;7,2
+15;POC17F;Calotriton_arnoldi_laietanus;Occ.;F;4,5;6,6
+15;POC18F;Calotriton_arnoldi_laietanus;Occ.;F;4,69;4,6
+15;POC19F;Calotriton_arnoldi_laietanus;Occ.;F;4,91;6,7
+15;POC21F;Calotriton_arnoldi_laietanus;Occ.;F;5,09;6,8
+15;POC22F;Calotriton_arnoldi_laietanus;Occ.;F;5,31;6,4
+15;POC34F;Calotriton_arnoldi_laietanus;Occ.;F;5,44;8,2
+15;POC06M;Calotriton_arnoldi_laietanus;Occ.;M;5;5,5
+15;POC07M;Calotriton_arnoldi_laietanus;Occ.;M;6,29;7,2
+15;POC09M;Calotriton_arnoldi_laietanus;Occ.;M;5,78;6,6
+15;POC10M;Calotriton_arnoldi_laietanus;Occ.;M;5,83;7,6
+15;POC17M;Calotriton_arnoldi_laietanus;Occ.;M;6,14;8,3
+15;POC18M;Calotriton_arnoldi_laietanus;Occ.;M;4,65;8,8
+15;POC19M;Calotriton_arnoldi_laietanus;Occ.;M;5,34;6,4
+15;POC21M;Calotriton_arnoldi_laietanus;Occ.;M;5,78;6,9
+15;POC22M;Calotriton_arnoldi_laietanus;Occ.;M;5,75;7,3
+15;POC34M;Calotriton_arnoldi_laietanus;Occ.;M;5,52;7,6
+17;POC06F;Calotriton_arnoldi_laietanus;Occ.;F;4,75;3,5
+17;POC07F;Calotriton_arnoldi_laietanus;Occ.;F;5,2;6,5
+17;POC09F;Calotriton_arnoldi_laietanus;Occ.;F;5,01;8,4
+17;POC10F;Calotriton_arnoldi_laietanus;Occ.;F;4,17;7,7
+17;POC17F;Calotriton_arnoldi_laietanus;Occ.;F;4,39;6
+17;POC18F;Calotriton_arnoldi_laietanus;Occ.;F;4,4;6,1
+17;POC19F;Calotriton_arnoldi_laietanus;Occ.;F;4,32;7,7
+17;POC21F;Calotriton_arnoldi_laietanus;Occ.;F;4,77;7,4
+17;POC22F;Calotriton_arnoldi_laietanus;Occ.;F;4,36;7,2
+17;POC34F;Calotriton_arnoldi_laietanus;Occ.;F;4,92;9,6
+17;POC06M;Calotriton_arnoldi_laietanus;Occ.;M;5,05;5,7
+17;POC07M;Calotriton_arnoldi_laietanus;Occ.;M;5,91;7
+17;POC09M;Calotriton_arnoldi_laietanus;Occ.;M;5,81;7,3
+17;POC10M;Calotriton_arnoldi_laietanus;Occ.;M;5,28;8,3
+17;POC17M;Calotriton_arnoldi_laietanus;Occ.;M;6,01;10
+17;POC18M;Calotriton_arnoldi_laietanus;Occ.;M;4,81;4,2
+17;POC19M;Calotriton_arnoldi_laietanus;Occ.;M;5,54;6,4
+17;POC21M;Calotriton_arnoldi_laietanus;Occ.;M;5,28;6,1
+17;POC22M;Calotriton_arnoldi_laietanus;Occ.;M;6,09;7,8
+17;POC34M;Calotriton_arnoldi_laietanus;Occ.;M;5,4;6,7
+7;CPEF2F;Calotriton_asper;Coll de Pal;F;4,9;4,3
+7;CPLF1F;Calotriton_asper;Coll de Pal;F;5,2;4,5
+7;CPLF2F;Calotriton_asper;Coll de Pal;F;6,6;4,9
+7;CPLF4F;Calotriton_asper;Coll de Pal;F;8,7;4,6
+7;CPLF5F;Calotriton_asper;Coll de Pal;F;5;2,9
+7;CPLF6F;Calotriton_asper;Coll de Pal;F;6,3;4,4
+7;CPRF1F;Calotriton_asper;Coll de Pal;F;7,3;4,5
+7;CPRF3F;Calotriton_asper;Coll de Pal;F;8,4;4,3
+7;CPRF4F;Calotriton_asper;Coll de Pal;F;8,8;2,9
+7;CPEM2M;Calotriton_asper;Coll de Pal;M;10,4;5
+7;CPLM1M;Calotriton_asper;Coll de Pal;M;7,6;4,5
+7;CPLM2M;Calotriton_asper;Coll de Pal;M;10,5;4,2
+7;CPLM3M;Calotriton_asper;Coll de Pal;M;6,7;4,4
+7;CPLM4M;Calotriton_asper;Coll de Pal;M;9,2;4,7
+7;CPRM1M;Calotriton_asper;Coll de Pal;M;4,8;5
+7;CPRM2M;Calotriton_asper;Coll de Pal;M;10,5;2,9
+7;CPRM3M;Calotriton_asper;Coll de Pal;M;8,5;4,2
+7;CPRM4M;Calotriton_asper;Coll de Pal;M;7,8;3,9
+7;CPRM5M;Calotriton_asper;Coll de Pal;M;9,1;4,9
+9;CPEF2F;Calotriton_asper;Coll de Pal;F;4,6;6,1
+9;CPLF1F;Calotriton_asper;Coll de Pal;F;5,2;5,3
+9;CPLF2F;Calotriton_asper;Coll de Pal;F;6,3;4,7
+9;CPLF4F;Calotriton_asper;Coll de Pal;F;8,5;3,7
+9;CPLF5F;Calotriton_asper;Coll de Pal;F;5;3,3
+9;CPLF6F;Calotriton_asper;Coll de Pal;F;5,6;4,3
+9;CPRF1F;Calotriton_asper;Coll de Pal;F;6,7;3,5
+9;CPRF3F;Calotriton_asper;Coll de Pal;F;7,6;6,5
+9;CPRF4F;Calotriton_asper;Coll de Pal;F;8;3,9
+9;CPEM2M;Calotriton_asper;Coll de Pal;M;10,3;7,3
+9;CPLM1M;Calotriton_asper;Coll de Pal;M;7,6;6
+9;CPLM2M;Calotriton_asper;Coll de Pal;M;10,3;3,8
+9;CPLM3M;Calotriton_asper;Coll de Pal;M;6,2;4,9
+9;CPLM4M;Calotriton_asper;Coll de Pal;M;8,8;2,5
+9;CPRM1M;Calotriton_asper;Coll de Pal;M;4,6;6,1
+9;CPRM2M;Calotriton_asper;Coll de Pal;M;10,6;4,9
+9;CPRM3M;Calotriton_asper;Coll de Pal;M;8,2;4,9
+9;CPRM4M;Calotriton_asper;Coll de Pal;M;7,4;4,8
+9;CPRM5M;Calotriton_asper;Coll de Pal;M;8,7;4,8
+11;CPEF2F;Calotriton_asper;Coll de Pal;F;4,8;5,2
+11;CPLF1F;Calotriton_asper;Coll de Pal;F;5,1;6,1
+11;CPLF2F;Calotriton_asper;Coll de Pal;F;6,3;6,2
+11;CPLF3F;Calotriton_asper;Coll de Pal;F;5,7;4,7
+11;CPLF4F;Calotriton_asper;Coll de Pal;F;8,2;9,2
+11;CPLF5F;Calotriton_asper;Coll de Pal;F;4,7;6,6
+11;CPLF6F;Calotriton_asper;Coll de Pal;F;5,8;7,1
+11;CPRF1F;Calotriton_asper;Coll de Pal;F;6,9;5,6
+11;CPRF3F;Calotriton_asper;Coll de Pal;F;8,2;5,9
+11;CPRF4F;Calotriton_asper;Coll de Pal;F;8,1;5,1
+11;CPEM2M;Calotriton_asper;Coll de Pal;M;10,5;6,1
+11;CPLM1M;Calotriton_asper;Coll de Pal;M;7,4;6,6
+11;CPLM2M;Calotriton_asper;Coll de Pal;M;10,5;4,9
+11;CPLM3M;Calotriton_asper;Coll de Pal;M;6,2;5,8
+11;CPLM4M;Calotriton_asper;Coll de Pal;M;8,3;4,6
+11;CPRM1M;Calotriton_asper;Coll de Pal;M;4,8;5,8
+11;CPRM2M;Calotriton_asper;Coll de Pal;M;10,5;3,8
+11;CPRM3M;Calotriton_asper;Coll de Pal;M;8,5;2,1
+11;CPRM4M;Calotriton_asper;Coll de Pal;M;7,5;3,2
+11;CPRM5M;Calotriton_asper;Coll de Pal;M;8,6;2,4
+13;CPEF2F;Calotriton_asper;Coll de Pal;F;4,8;5,1
+13;CPLF1F;Calotriton_asper;Coll de Pal;F;5,1;6,3
+13;CPLF2F;Calotriton_asper;Coll de Pal;F;6,3;5,5
+13;CPLF3F;Calotriton_asper;Coll de Pal;F;6;6,7
+13;CPLF4F;Calotriton_asper;Coll de Pal;F;8,6;8,1
+13;CPLF5F;Calotriton_asper;Coll de Pal;F;4,8;6,3
+13;CPLF6F;Calotriton_asper;Coll de Pal;F;5,7;7,4
+13;CPRF1F;Calotriton_asper;Coll de Pal;F;6,6;5,3
+13;CPRF3F;Calotriton_asper;Coll de Pal;F;7,9;5,5
+13;CPRF4F;Calotriton_asper;Coll de Pal;F;8,2;7,9
+13;CPEM2M;Calotriton_asper;Coll de Pal;M;10,2;7
+13;CPLM1M;Calotriton_asper;Coll de Pal;M;7,4;7,2
+13;CPLM2M;Calotriton_asper;Coll de Pal;M;10;5,5
+13;CPLM3M;Calotriton_asper;Coll de Pal;M;6,4;6,3
+13;CPLM4M;Calotriton_asper;Coll de Pal;M;8,6;6
+13;CPRM1M;Calotriton_asper;Coll de Pal;M;4,8;5,7
+13;CPRM2M;Calotriton_asper;Coll de Pal;M;10,5;4,5
+13;CPRM3M;Calotriton_asper;Coll de Pal;M;8,5;5,8
+13;CPRM4M;Calotriton_asper;Coll de Pal;M;7,6;6,3
+13;CPRM5M;Calotriton_asper;Coll de Pal;M;9;5,7
+15;CPEF2F;Calotriton_asper;Coll de Pal;F;5;2,4
+15;CPLF1F;Calotriton_asper;Coll de Pal;F;5;6,6
+15;CPLF2F;Calotriton_asper;Coll de Pal;F;6,2;7,1
+15;CPLF3F;Calotriton_asper;Coll de Pal;F;6;7,7
+15;CPLF4F;Calotriton_asper;Coll de Pal;F;8,2;8,3
+15;CPLF5F;Calotriton_asper;Coll de Pal;F;4,7;7,8
+15;CPLF6F;Calotriton_asper;Coll de Pal;F;5,7;7,9
+15;CPRF1F;Calotriton_asper;Coll de Pal;F;7,2;4,2
+15;CPRF3F;Calotriton_asper;Coll de Pal;F;8,1;5,8
+15;CPRF4F;Calotriton_asper;Coll de Pal;F;8;5,6
+15;CPEM2M;Calotriton_asper;Coll de Pal;M;10,6;7,8
+15;CPLM1M;Calotriton_asper;Coll de Pal;M;7,4;8,9
+15;CPLM2M;Calotriton_asper;Coll de Pal;M;10,4;8,7
+15;CPLM3M;Calotriton_asper;Coll de Pal;M;6;7,2
+15;CPLM4M;Calotriton_asper;Coll de Pal;M;8,1;8,7
+15;CPRM1M;Calotriton_asper;Coll de Pal;M;4,9;6,4
+15;CPRM2M;Calotriton_asper;Coll de Pal;M;10,5;5,9
+15;CPRM3M;Calotriton_asper;Coll de Pal;M;8,3;4,2
+15;CPRM4M;Calotriton_asper;Coll de Pal;M;7,4;4,7
+15;CPRM5M;Calotriton_asper;Coll de Pal;M;9,1;6,3
+17;CPEF2F;Calotriton_asper;Coll de Pal;F;4,8;5,7
+17;CPLF1F;Calotriton_asper;Coll de Pal;F;5;6,3
+17;CPLF2F;Calotriton_asper;Coll de Pal;F;6,4;6,9
+17;CPLF3F;Calotriton_asper;Coll de Pal;F;5,7;6,8
+17;CPLF4F;Calotriton_asper;Coll de Pal;F;8,5;7,6
+17;CPLF5F;Calotriton_asper;Coll de Pal;F;4,8;5,4
+17;CPLF6F;Calotriton_asper;Coll de Pal;F;5,9;6,7
+17;CPRF1F;Calotriton_asper;Coll de Pal;F;6,9;7,3
+17;CPRF3F;Calotriton_asper;Coll de Pal;F;8;5,1
+17;CPRF4F;Calotriton_asper;Coll de Pal;F;7,8;5,6
+17;CPEM2M;Calotriton_asper;Coll de Pal;M;10,5;7,7
+17;CPLM1M;Calotriton_asper;Coll de Pal;M;7,5;4,8
+17;CPLM2M;Calotriton_asper;Coll de Pal;M;10,4;8,3
+17;CPLM3M;Calotriton_asper;Coll de Pal;M;6,1;6,1
+17;CPLM4M;Calotriton_asper;Coll de Pal;M;8,3;7,8
+17;CPRM1M;Calotriton_asper;Coll de Pal;M;5;7,2
+17;CPRM2M;Calotriton_asper;Coll de Pal;M;10,7;3,8
+17;CPRM3M;Calotriton_asper;Coll de Pal;M;7,9;8
+17;CPRM4M;Calotriton_asper;Coll de Pal;M;7,5;10,8
+17;CPRM5M;Calotriton_asper;Coll de Pal;M;7,5;5,8
+7;GLF1F;Calotriton_asper;Garrotxa;F;3,3;4,3
+7;GLF2F;Calotriton_asper;Garrotxa;F;9,1;7
+7;GLF3F;Calotriton_asper;Garrotxa;F;7,1;6
+7;GLF4F;Calotriton_asper;Garrotxa;F;6;6,1
+7;GLF5F;Calotriton_asper;Garrotxa;F;8,2;4,3
+7;GRM1F;Calotriton_asper;Garrotxa;F;7,1;3,1
+7;GRM2F;Calotriton_asper;Garrotxa;F;11,2;8
+7;GRM3F;Calotriton_asper;Garrotxa;F;9,9;5,3
+7;GRM4F;Calotriton_asper;Garrotxa;F;7,8;3,8
+7;GRM5F;Calotriton_asper;Garrotxa;F;9,8;5,7
+7;GLM1M;Calotriton_asper;Garrotxa;M;12,4;6,5
+7;GLM2M;Calotriton_asper;Garrotxa;M;7,7;6,6
+7;GLM3M;Calotriton_asper;Garrotxa;M;7,8;6,7
+7;GLM4M;Calotriton_asper;Garrotxa;M;6,7;6,4
+7;GLM5M;Calotriton_asper;Garrotxa;M;6;5,9
+7;GRF1M;Calotriton_asper;Garrotxa;M;3,7;0,8
+7;GRF2M;Calotriton_asper;Garrotxa;M;5,1;2,8
+7;GRF3M;Calotriton_asper;Garrotxa;M;6,2;3,7
+7;GRF4M;Calotriton_asper;Garrotxa;M;5,7;2,1
+7;GRF5M;Calotriton_asper;Garrotxa;M;10,2;2,9
+9;GLF1F;Calotriton_asper;Garrotxa;F;3,1;1,5
+9;GLF2F;Calotriton_asper;Garrotxa;F;8,9;2,3
+9;GLF3F;Calotriton_asper;Garrotxa;F;7,1;3,2
+9;GLF4F;Calotriton_asper;Garrotxa;F;6;5,3
+9;GLF5F;Calotriton_asper;Garrotxa;F;8,1;1,6
+9;GRM1F;Calotriton_asper;Garrotxa;F;7,1;4,2
+9;GRM2F;Calotriton_asper;Garrotxa;F;11,5;5
+9;GRM3F;Calotriton_asper;Garrotxa;F;10,1;4,5
+9;GRM4F;Calotriton_asper;Garrotxa;F;7,6;6,1
+9;GRM5F;Calotriton_asper;Garrotxa;F;9,8;7,1
+9;GLM1M;Calotriton_asper;Garrotxa;M;12,4;4,7
+9;GLM2M;Calotriton_asper;Garrotxa;M;7,6;3,5
+9;GLM3M;Calotriton_asper;Garrotxa;M;7,5;3,4
+9;GLM4M;Calotriton_asper;Garrotxa;M;6,7;4,7
+9;GLM5M;Calotriton_asper;Garrotxa;M;5,5;4,1
+9;GRF1M;Calotriton_asper;Garrotxa;M;3,7;3
+9;GRF2M;Calotriton_asper;Garrotxa;M;5,1;2,8
+9;GRF3M;Calotriton_asper;Garrotxa;M;6,6;4,1
+9;GRF4M;Calotriton_asper;Garrotxa;M;5,8;5,5
+9;GRF5M;Calotriton_asper;Garrotxa;M;10,1;4,5
+11;GLF1F;Calotriton_asper;Garrotxa;F;3,1;3,4
+11;GLF2F;Calotriton_asper;Garrotxa;F;8,6;5
+11;GLF3F;Calotriton_asper;Garrotxa;F;7,1;3,6
+11;GLF4F;Calotriton_asper;Garrotxa;F;5,9;3,1
+11;GLF5F;Calotriton_asper;Garrotxa;F;8,3;5,6
+11;GRM1F;Calotriton_asper;Garrotxa;F;6,9;3
+11;GRM2F;Calotriton_asper;Garrotxa;F;11,3;5,7
+11;GRM3F;Calotriton_asper;Garrotxa;F;10,1;2,8
+11;GRM4F;Calotriton_asper;Garrotxa;F;7,3;6,6
+11;GRM5F;Calotriton_asper;Garrotxa;F;9,5;5,7
+11;GLM1M;Calotriton_asper;Garrotxa;M;12,5;5,5
+11;GLM2M;Calotriton_asper;Garrotxa;M;7,6;4,4
+11;GLM3M;Calotriton_asper;Garrotxa;M;7,6;2,8
+11;GLM4M;Calotriton_asper;Garrotxa;M;6,6;6,5
+11;GLM5M;Calotriton_asper;Garrotxa;M;6;4,6
+11;GRF1M;Calotriton_asper;Garrotxa;M;3,6;2,3
+11;GRF2M;Calotriton_asper;Garrotxa;M;4,8;2
+11;GRF3M;Calotriton_asper;Garrotxa;M;6,3;5,2
+11;GRF4M;Calotriton_asper;Garrotxa;M;5,8;4,3
+11;GRF5M;Calotriton_asper;Garrotxa;M;10;4
+13;GLF1F;Calotriton_asper;Garrotxa;F;3,4;3,9
+13;GLF2F;Calotriton_asper;Garrotxa;F;8,3;1,5
+13;GLF3F;Calotriton_asper;Garrotxa;F;7,5;4,5
+13;GLF4F;Calotriton_asper;Garrotxa;F;6,1;5,3
+13;GLF5F;Calotriton_asper;Garrotxa;F;8,7;4,3
+13;GRM1F;Calotriton_asper;Garrotxa;F;6,9;2,9
+13;GRM2F;Calotriton_asper;Garrotxa;F;11,2;6,6
+13;GRM3F;Calotriton_asper;Garrotxa;F;10,2;5,9
+13;GRM4F;Calotriton_asper;Garrotxa;F;7,3;2
+13;GRM5F;Calotriton_asper;Garrotxa;F;9,6;5,1
+13;GLM1M;Calotriton_asper;Garrotxa;M;12,1;5,4
+13;GLM2M;Calotriton_asper;Garrotxa;M;7,5;3,6
+13;GLM3M;Calotriton_asper;Garrotxa;M;7,9;3,2
+13;GLM4M;Calotriton_asper;Garrotxa;M;7,3;5,8
+13;GLM5M;Calotriton_asper;Garrotxa;M;6;4,4
+13;GRF1M;Calotriton_asper;Garrotxa;M;3,6;2,4
+13;GRF2M;Calotriton_asper;Garrotxa;M;4,8;2,7
+13;GRF3M;Calotriton_asper;Garrotxa;M;6,2;4,2
+13;GRF4M;Calotriton_asper;Garrotxa;M;5,9;1,1
+13;GRF5M;Calotriton_asper;Garrotxa;M;9,8;4,1
+15;GLF1F;Calotriton_asper;Garrotxa;F;3,7;4,3
+15;GLF2F;Calotriton_asper;Garrotxa;F;8,1;4,6
+15;GLF3F;Calotriton_asper;Garrotxa;F;7,1;3,3
+15;GLF4F;Calotriton_asper;Garrotxa;F;6;7
+15;GLF5F;Calotriton_asper;Garrotxa;F;8,1;7,8
+15;GRM1F;Calotriton_asper;Garrotxa;F;7;3,4
+15;GRM2F;Calotriton_asper;Garrotxa;F;11;4,6
+15;GRM3F;Calotriton_asper;Garrotxa;F;10,3;5,9
+15;GRM4F;Calotriton_asper;Garrotxa;F;7,3;5,2
+15;GRM5F;Calotriton_asper;Garrotxa;F;9,9;6,5
+15;GLM1M;Calotriton_asper;Garrotxa;M;12;7,8
+15;GLM2M;Calotriton_asper;Garrotxa;M;7,1;4
+15;GLM3M;Calotriton_asper;Garrotxa;M;7,6;8,1
+15;GLM4M;Calotriton_asper;Garrotxa;M;6,7;7
+15;GLM5M;Calotriton_asper;Garrotxa;M;5,6;6,3
+15;GRF1M;Calotriton_asper;Garrotxa;M;3,4;3,9
+15;GRF2M;Calotriton_asper;Garrotxa;M;4,8;5,4
+15;GRF3M;Calotriton_asper;Garrotxa;M;6,1;5,5
+15;GRF4M;Calotriton_asper;Garrotxa;M;5,6;6,7
+15;GRF5M;Calotriton_asper;Garrotxa;M;10,1;7,7
+17;GLF1F;Calotriton_asper;Garrotxa;F;3,5;5,9
+17;GLF2F;Calotriton_asper;Garrotxa;F;8,1;6,1
+17;GLF3F;Calotriton_asper;Garrotxa;F;7,1;5,3
+17;GLF4F;Calotriton_asper;Garrotxa;F;6;8
+17;GLF5F;Calotriton_asper;Garrotxa;F;8;7,8
+17;GRM1F;Calotriton_asper;Garrotxa;F;7,1;3,5
+17;GRM2F;Calotriton_asper;Garrotxa;F;11,4;6,3
+17;GRM3F;Calotriton_asper;Garrotxa;F;10;6,4
+17;GRM4F;Calotriton_asper;Garrotxa;F;7,4;5,3
+17;GRM5F;Calotriton_asper;Garrotxa;F;9,5;7,8
+17;GLM1M;Calotriton_asper;Garrotxa;M;12,1;8,6
+17;GLM2M;Calotriton_asper;Garrotxa;M;7,2;6
+17;GLM3M;Calotriton_asper;Garrotxa;M;7,7;7,7
+17;GLM4M;Calotriton_asper;Garrotxa;M;6,7;8,3
+17;GLM5M;Calotriton_asper;Garrotxa;M;5,6;7,6
+17;GRF1M;Calotriton_asper;Garrotxa;M;3,7;4,4
+17;GRF2M;Calotriton_asper;Garrotxa;M;5,1;4,3
+17;GRF3M;Calotriton_asper;Garrotxa;M;6;4,1
+17;GRF4M;Calotriton_asper;Garrotxa;M;5,8;4,5
+17;GRF5M;Calotriton_asper;Garrotxa;M;9,9;6,6

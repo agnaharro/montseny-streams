@@ -19,9 +19,6 @@ The relation between metabolic rate and temperature in an ectotherm is crucial t
 its future responses towards environmental parameters and/or changing environment. Here, we 
 fit this statistical Thermal Performance Curve (TPC) for the species Calotriton arnoldi with the package rTPC. These series are the input of the [TPC](tpc.qmd).
 
-## Data
-We run the necessary data and change it to ease the fit. 
-
 ```{r data-tpc}
 #| code-summary: "Data"
 
@@ -32,7 +29,7 @@ raw_data=read.csv2("data/data_calotriton.csv")
 Calotriton_arnoldi=subset(raw_data, especie!="Calotriton_asper")
 ```
 
-## Simplest TPC
+## Simple TPC
 
 Below, we fit the simplest TPC for Calotriton arnoldi. This TPC just evaluates the relation
 between the metabolic rate and temperature.
@@ -66,10 +63,10 @@ TPC=nls_multstart(TME ~ gaussian_1987(temp = temp, rmax, topt, a),
                       upper = upper,
                       supp_errors = 'Y',
                       lhstype = 'random')
+
 saveRDS(TPC, "fit/TPC")
 
-summary(TPC)
-
+calc_params(TPC)
 
 ##Predict new data
 new_data <- data.frame(temp = seq(min(Calotriton_arnoldi$temp), max(Calotriton_arnoldi$temp), 0.1))
@@ -201,9 +198,9 @@ TPC_mass_spp = nls_multstart(TME ~
                       supp_errors = 'Y',
                       lhstype = 'random')
 
-summary(TPC_mass_spp)
-
 saveRDS(TPC_mass_spp, "fit/TPC_mass_spp")
+
+summary(TPC_mass_spp)
 ```
 
 ```{r load-tpc_mass_spp}

@@ -1,15 +1,20 @@
 ---
-title: "DEB model for Calotriton arnoldi"
+title: "DEB model for *Calotriton arnoldi*"
+subtitle: "Biophysical mechanistic model for an endangered endemic species"
 format: html
 ---
 
 ## Overview
 
-This project's main objective is to perform a DEB biophysical mechanistic model for 
-the endangered species Calotriton arnoldi (the Montseny brook newt) as an evaluation 
-of its physiological performance under certain environmental conditions.
+The Montseny brook newt (*Calotriton arnoldi*) is the most endangered amphibian in Europe.
+This Biology's degree Final Project aims to understand through mechanistic modelling its
+thermal niche and its responses in front of physical parameters and/or changing environment.
 
-## Pages
+*Calotriton arnoldi*'s habitat is the Montseny massif (central Catalonia; 41.7933° N, 2.4031° E).
+Its small population size, genetic flux, and habitat degradation are leading it to extinction
+(Critical Endangered species).
+
+## Workflow
 
 - [TPC](tpc.qmd): thermal performance curve for the species. 
 - [Microclimate](microclimate.qmd): microclimate model for the site.

@@ -17,23 +17,59 @@ Its small population size, genetic flux, and habitat degradation are leading it 
 There are two subspecies of *Calotriton arnoldi*: the occidental *Calotriton arnoldi arnoldi*, and 
 the oriental *Calotriton arnoldi laietanus*.
 
-<!-- Cargar Swiper -->
+```{=html}
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
-
 <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
 
-<div class="row">
+<style>
+.carousel-container {
+  display: flex;
+  gap: 20px;
+  width: 100%;
+}
+
+.carousel-column {
+  flex: 1;
+  min-width: 0;
+  text-align: center;
+}
+
+.carousel-column img {
+  width: 100%;
+  height: 300px;
+  object-fit: contain;
+}
+
+.carousel-caption {
+  margin-top: 8px;
+  font-size: 0.9em;
+  color: #666;
+}
+
+@media (max-width: 600px) {
+  .carousel-container {
+    flex-direction: column;
+  }
+}
+</style>
+
+<div class="carousel-container">
 
   <!-- Carrusel 1 -->
-  <div class="col-md-6">
+  <div class="carousel-column">
     <div class="swiper carousel1">
       <div class="swiper-wrapper">
+
         <div class="swiper-slide">
-          <img src="images/c_arnoldi_arnoldi_1.jpeg" style="width:100%">
+          <img src="images/c_arnoldi_arnoldi_1.jpeg">
+          <p class="carousel-caption">*Calotriton arnoldi arnoldi* (photo from iNaturalist) </p>
         </div>
+
         <div class="swiper-slide">
-          <img src="images/c_arnoldi_arnoldi_2.jpeg" style="width:100%">
+          <img src="images/c_arnoldi_arnoldi_2.jpeg">
+          <p class="carousel-caption">*Calotriton arnoldi arnoldi* (photo from iNaturalist) </p>
         </div>
+
       </div>
       <div class="swiper-button-prev"></div>
       <div class="swiper-button-next"></div>
@@ -41,15 +77,20 @@ the oriental *Calotriton arnoldi laietanus*.
   </div>
 
   <!-- Carrusel 2 -->
-  <div class="col-md-6">
+  <div class="carousel-column">
     <div class="swiper carousel2">
       <div class="swiper-wrapper">
+
         <div class="swiper-slide">
-          <img src="images/c_arnoldi_laietanus_1.jpg" style="width:100%">
+          <img src="images/c_arnoldi_laietanus_1.jpg">
+          <p class="carousel-caption">*Calotriton arnoldi laietanus* (photo from iNaturalist) </p>
         </div>
+
         <div class="swiper-slide">
-          <img src="images/c_arnoldi_laietanus_2.jpg" style="width:100%">
+          <img src="images/c_arnoldi_laietanus_2.jpg">
+          <p class="carousel-caption">*Calotriton arnoldi laietanus* (photo from iNaturalist) </p>
         </div>
+
       </div>
       <div class="swiper-button-prev"></div>
       <div class="swiper-button-next"></div>
@@ -79,12 +120,17 @@ document.addEventListener("DOMContentLoaded", function() {
 
 });
 </script>
+```
 
 ## Workflow
 
-- [TPC](tpc.qmd): thermal performance curve for the species. 
-- [Microclimate](microclimate.qmd): microclimate model for the site.
-- [Ectotherm model](ectotherm.qmd): body temperature and activity.
+In general, this project has four steps. First, we fit the [Thermal Performance Curve](tpc.qmd) between the metabolic rate and temperature to know its response to that environmental variable. 
+
+Then, a [microclimate model](microclimate.qmd) is made and tested with observed data to be able to confidently predict the water temperature where the brook newt lives.
+
+Next, an [ectotherm model](ectotherm.qmd) uses this data to predict how individuals exchange heat, mass and water with the environment and its consequences (as body temperature or hours of foraging).
+
+Finally, a [Dynamic Energy Budget model](deb.qmd) describes how *Calotriton arnoldi* uses its energy on survival, growth, and reproduction and how that energy intake impacts its life cycle.
 
 ## Data
 

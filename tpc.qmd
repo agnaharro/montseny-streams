@@ -66,6 +66,8 @@ TPC=nls_multstart(TME ~ gaussian_1987(temp = temp, rmax, topt, a),
 
 saveRDS(TPC, "fit/TPC")
 
+summary(TPC)
+
 calc_params(TPC)
 
 ##Predict new data
@@ -172,11 +174,7 @@ ggplot(pred, aes(x = temp, y = mass)) +
 ```
 
 ## The effect of subspecies
-Calotriton arnoldi has two subspecies: Calotriton arnoldi arnoldi (which lives in the oriental
-part of Montseny), and Calotriton anroldi laietanus (occidental). Both live in different thermal 
-conditions, as the oriental part is warmer than the occidental. Therefore, there may be some 
-adaptive physiological differences between the two populations. We introduce the subspecies effect
-on the TPC_mass as a dummy variable.
+As the habitat's thermal conditions differ between the two subspecies of *C. arnoldi*, we hypothesize that they may also differ on thermal parameters as a possible local adaptation. Therefore, we add the effect of the subspecies to the TPC_mass as a dummy variable (D = 0 for *C. arnoldi arnoldi*, and D = 1 for *C. arnoldi laietanus*).
 
 ```{r fit-tpc_mass_ssp}
 #| code-summary: "Fit the TPC_mass with the subspecies effect"

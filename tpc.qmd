@@ -172,8 +172,8 @@ ggplot(pred, aes(x = temp, y = mass)) +
 ```
 
 ## The effect of subspecies
-Calotriton arnoldi has two subspecies: Calotriton arnoldi arnoldi (which lives in the occidental
-part of Montseny), and Calotriton anroldi laietanus (oriental). Both live in different thermal 
+Calotriton arnoldi has two subspecies: Calotriton arnoldi arnoldi (which lives in the oriental
+part of Montseny), and Calotriton anroldi laietanus (occidental). Both live in different thermal 
 conditions, as the oriental part is warmer than the occidental. Therefore, there may be some 
 adaptive physiological differences between the two populations. We introduce the subspecies effect
 on the TPC_mass as a dummy variable.

@@ -10,9 +10,75 @@ The Montseny brook newt (*Calotriton arnoldi*) is the most endangered amphibian 
 This Biology's degree Final Project aims to understand through mechanistic modelling its
 thermal niche and its responses in front of physical parameters and/or changing environment.
 
-*Calotriton arnoldi*'s habitat is the Montseny massif (central Catalonia; 41.7933° N, 2.4031° E).
+*Calotriton arnoldi* 's habitat is the Montseny massif (central Catalonia; 41.7933° N, 2.4031° E).
 Its small population size, genetic flux, and habitat degradation are leading it to extinction
-(Critical Endangered species).
+(Critical Endangered species). 
+
+There are two subspecies of *Calotriton arnoldi*: the occidental *Calotriton arnoldi arnoldi*, and 
+the oriental *Calotriton arnoldi laietanus*.
+
+<!-- Cargar Swiper -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+<div class="row">
+
+  <!-- Carrusel 1 -->
+  <div class="col-md-6">
+    <div class="swiper carousel1">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide">
+          <img src="images/c_arnoldi_arnoldi_1.jpeg" style="width:100%">
+        </div>
+        <div class="swiper-slide">
+          <img src="images/c_arnoldi_arnoldi_2.jpeg" style="width:100%">
+        </div>
+      </div>
+      <div class="swiper-button-prev"></div>
+      <div class="swiper-button-next"></div>
+    </div>
+  </div>
+
+  <!-- Carrusel 2 -->
+  <div class="col-md-6">
+    <div class="swiper carousel2">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide">
+          <img src="images/c_arnoldi_laietanus_1.jpg" style="width:100%">
+        </div>
+        <div class="swiper-slide">
+          <img src="images/c_arnoldi_laietanus_2.jpg" style="width:100%">
+        </div>
+      </div>
+      <div class="swiper-button-prev"></div>
+      <div class="swiper-button-next"></div>
+    </div>
+  </div>
+
+</div>
+
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+
+  new Swiper(".carousel1", {
+    loop: true,
+    navigation: {
+      nextEl: ".carousel1 .swiper-button-next",
+      prevEl: ".carousel1 .swiper-button-prev"
+    }
+  });
+
+  new Swiper(".carousel2", {
+    loop: true,
+    navigation: {
+      nextEl: ".carousel2 .swiper-button-next",
+      prevEl: ".carousel2 .swiper-button-prev"
+    }
+  });
+
+});
+</script>
 
 ## Workflow
 

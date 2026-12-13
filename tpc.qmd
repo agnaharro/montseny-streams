@@ -15,15 +15,13 @@ library(broom)
 
 ## Overview
 
-The relation between metabolic rate and temperature in an ectotherm is crucial to understand
-its future responses towards environmental parameters and/or changing environment. Here, we 
-fit this statistical Thermal Performance Curve (TPC) for the species Calotriton arnoldi with the package rTPC. These series are the input of the [TPC](tpc.qmd).
+The relation between metabolic rate and temperature in an ectotherm is crucial to understand its future responses towards environmental parameters and/or changing environment. Here, we fit this statistical Thermal Performance Curve (TPC) for the species Calotriton arnoldi with the package rTPC. These series are the input of the [TPC](tpc.qmd).
 
 ```{r data-tpc}
 #| code-summary: "Data"
 
 ###READ DATA:
-raw_data=read.csv2("data/data_calotriton.csv")
+raw_data=readRDS("data/data_calotriton.rds")
 
 ##C.arnoldi subset
 Calotriton_arnoldi=subset(raw_data, especie!="Calotriton_asper")
@@ -31,8 +29,7 @@ Calotriton_arnoldi=subset(raw_data, especie!="Calotriton_asper")
 
 ## Simple TPC
 
-Below, we fit the simplest TPC for Calotriton arnoldi. This TPC just evaluates the relation
-between the metabolic rate and temperature.
+Below, we fit the simplest TPC for Calotriton arnoldi. This TPC just evaluates the relation between the metabolic rate and temperature.
 
 ```{r fit-tpc}
 #| code-summary: "Fit the TPC"
@@ -88,7 +85,7 @@ TPC = readRDS("fit/TPC")
 #| fig-align: "center"
 #| fig-width: 7
 #| fig-height: 4
-#| fig-cap: "Thermal Performance Curve of Calotriton arnoldi between its metabolic rate (TME) and temperature"
+#| fig-cap: "Figure 1: Thermal Performance Curve of Calotriton arnoldi between its metabolic rate (TME) and temperature"
 
 ggplot(Calotriton_arnoldi, mapping=aes(x=temp,y=TME))+
   geom_point()+
@@ -147,7 +144,7 @@ TPC = readRDS("fit/TPC_mass")
 #| fig-align: "center"
 #| fig-width: 7
 #| fig-height: 4
-#| fig-cap: "Thermal Performance Curve of Calotriton arnoldi between its metabolic rate (TME), and mass and temperature"
+#| fig-cap: "Figure 2: Thermal Performance Curve of Calotriton arnoldi between its metabolic rate (TME), and mass and temperature with the isothermal lines"
 
 ggplot(pred, aes(x = temp, y = mass)) +
   
@@ -173,8 +170,9 @@ ggplot(pred, aes(x = temp, y = mass)) +
   theme_bw()
 ```
 
-## The effect of subspecies
-As the habitat's thermal conditions differ between the two subspecies of *C. arnoldi*, we hypothesize that they may also differ on thermal parameters as a possible local adaptation. Therefore, we add the effect of the subspecies to the TPC_mass as a dummy variable (D = 0 for *C. arnoldi arnoldi*, and D = 1 for *C. arnoldi laietanus*).
+## The effect of the subspecies
+As the habitat's thermal conditions differ between the two subspecies of *C. arnoldi*, we hypothesize that they may also differ on thermal parameters as a possible local adaptation. Therefore, we add the effect of the subspecies to the TPC_mass as a dummy variable (D = 0 for *C. arnoldi arnoldi*, and 
+D = 1 for *C. arnoldi laietanus*).
 
 ```{r fit-tpc_mass_ssp}
 #| code-summary: "Fit the TPC_mass with the subspecies effect"
